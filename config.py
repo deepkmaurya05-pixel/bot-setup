@@ -1,0 +1,2 @@
+BOT_TOKEN = "YOUR_BOT_TOKEN_FROM_BOTFATHER"
+ADMIN_IDS = [123456789, 987654321]  # replace with your Telegram user ID(s)

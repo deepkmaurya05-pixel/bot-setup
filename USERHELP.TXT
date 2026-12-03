@@ -1,0 +1,18 @@
+📝 Notes & Customization
+
+· The How to Purchase button currently sends a generic instruction. You can edit the how_text inside how_to_pay_callback().
+· The Demo button opens a link set by /set_demo_link.
+· The premium link (from /set_premium_link) is not used in this version – you could add a /premium command that only works for premium users and sends that link.
+· Admin IDs are hardcoded in config.py. You can get your ID from @userinfobot on Telegram.
+· The bot does not automatically expire premium because you said “Lifetime VIP”. If you need time‑based premium, modify set_premium and add an expiry column.
+
+---
+
+🚀 Deployment
+
+To run 24/7, deploy on Railway, Heroku, or a VPS. For Railway:
+
+1. Push code to GitHub.
+2. Create new project on Railway, connect repo.
+3. Add BOT_TOKEN and ADMIN_IDS as environment variables (optional – you can keep them in config.py but better use env vars).
+4. Set start command: python bot.py
